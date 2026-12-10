@@ -247,6 +247,8 @@ Este proyecto es una implementación inicial del brazo robótico RX Robo Rider. 
 - Mejoras en la interfaz de usuario
 - Optimización del rendimiento
 
+Lista de lectura de papers y proyectos relacionados: [docs/papers/README.md](docs/papers/README.md).
+
 Para más información sobre el uso de LeRobot, consulta la [documentación oficial](https://github.com/huggingface/lerobot/blob/main/examples/7_get_started_with_real_robot.md#4-train-a-policy-on-your-data).
 
 ![Future Plans](https://via.placeholder.com/800x450?text=Future+Plans+for+RX+Robo+Rider)
